@@ -1,0 +1,506 @@
+{
+  "meta": {
+    "title": "AmperoLab — a studio for Ampero II Stage",
+    "description": "An unofficial learning site about the Ampero II Stage: lessons, presets, in-browser sound and a guitar assistant."
+  },
+  "header": {
+    "skip": "Skip to content",
+    "language": "Language",
+    "lightTheme": "Light theme",
+    "darkTheme": "Dark theme",
+    "learn": "Lessons",
+    "editor": "Presets",
+    "guitar": "Guitar",
+    "assistant": "Assistant"
+  },
+  "home": {
+    "title": "Get to know your Ampero without breaking anything",
+    "subtitle": "A replica of the editor and of the processor screen, right in the browser. Move blocks, turn knobs, make mistakes: your real patches stay untouched.",
+    "start": "Start with lesson one",
+    "all": "All lessons",
+    "board": {
+      "title": "Try it: press a pedal",
+      "hint": "This is a mock-up. Real sound is in the builder.",
+      "clean": "clean signal"
+    },
+    "editor": "Preset builder",
+    "guitar": "Virtual guitar",
+    "assistant": "Guitar assistant",
+    "sections": {
+      "title": "What's inside",
+      "editor": {
+        "title": "Preset builder",
+        "text": "Build a chain, hear it in the browser and download a file for the processor."
+      },
+      "guitar": {
+        "title": "Virtual guitar",
+        "text": "Different bodies and pickups: switch and hear the difference."
+      },
+      "learn": {
+        "title": "Lessons",
+        "text": "Five short lessons on the screen, the chain and the knobs."
+      },
+      "assistant": {
+        "title": "Assistant",
+        "text": "Answers about music, guitars, pedals and processors.",
+        "sample": "How is the bridge pickup different from the neck?"
+      }
+    }
+  },
+  "footer": {
+    "disclaimer": "Unofficial project, not affiliated with Hotone or any guitar maker. Names belong to their owners; drawings are schematic and the sound is approximate."
+  },
+  "editor": {
+    "patchName": "Lesson patch",
+    "save": "Save",
+    "emptySlot": "empty slot",
+    "power": "Turn the block in slot {slot} on or off",
+    "moveLeft": "left",
+    "moveRight": "right",
+    "selectHint": "Select a slot in the chain.",
+    "typeHint": "Pick an effect type on the left.",
+    "simplified": "A learning replica of the editor: some blocks and parameters are simplified and there is no sound yet."
+  },
+  "device": {
+    "patchName": "Lesson patch",
+    "mode": "Switch screen: patch or chain",
+    "off": "Off",
+    "input": "In",
+    "output": "Out",
+    "load": "Load",
+    "quick": "Quick knobs",
+    "simplified": "A simplified drawing of the processor screen. Labels are translated to the site language."
+  },
+  "learn": {
+    "title": "Lessons",
+    "subtitle": "Five short lessons. Watch how it is done, or do it yourself.",
+    "completed": "Completed",
+    "quizResult": "Quiz: {score} of {total}",
+    "back": "All lessons",
+    "modeTry": "Try it yourself",
+    "modeShow": "Show me",
+    "mode": "Lesson mode",
+    "step": "Step {current} of {total}",
+    "prev": "Back",
+    "next": "Next",
+    "finish": "To the quiz",
+    "showMe": "Do it for me",
+    "pause": "Pause",
+    "play": "Resume",
+    "done": "Done!",
+    "quizTitle": "Check yourself",
+    "check": "Check",
+    "again": "Take the lesson again",
+    "correct": "Correct",
+    "wrong": "Wrong",
+    "nextLesson": "Next lesson",
+    "steps": "Steps: {count}",
+    "number": "lesson {current} of {total}",
+    "path": "Lesson steps"
+  },
+  "lessons": {
+    "overview": {
+      "title": "Screen overview",
+      "summary": "Where things are in the editor.",
+      "steps": {
+        "welcome": {
+          "title": "This is the editor",
+          "text": "You build your tone here: the chain on top, settings of the selected block below."
+        },
+        "patch": {
+          "title": "Patch",
+          "text": "A patch (preset) stores the whole chain and its settings. Bank and number come before the name."
+        },
+        "chain": {
+          "title": "Signal chain",
+          "text": "Two lines of six slots. The signal runs left to right: line A first, then line B."
+        },
+        "select": {
+          "title": "Select a block",
+          "text": "Click the amp in slot A3."
+        },
+        "categories": {
+          "title": "Effect types",
+          "text": "The block type is on the left: DYN is compressors, DRV drives, AMP amps, DLY delays, RVB reverbs."
+        },
+        "models": {
+          "title": "Models",
+          "text": "The second column lists models of the selected type."
+        },
+        "params": {
+          "title": "Parameters",
+          "text": "Knobs and switches of the selected model live here."
+        },
+        "save": {
+          "title": "Saving",
+          "text": "Changes stay in the patch only after saving. Press Save."
+        }
+      },
+      "quiz": {
+        "slots": {
+          "question": "How many slots are in one line of the chain?",
+          "options": {
+            "a": "Four",
+            "b": "Six",
+            "c": "Twelve"
+          }
+        },
+        "star": {
+          "question": "What does the asterisk next to the patch name mean?",
+          "options": {
+            "a": "There are unsaved changes",
+            "b": "The patch is a favourite",
+            "c": "The patch is locked"
+          }
+        }
+      }
+    },
+    "chain": {
+      "title": "Signal chain",
+      "summary": "Block order, bypass and moving.",
+      "steps": {
+        "flow": {
+          "title": "Order matters",
+          "text": "Sound passes through blocks one by one. Compressor and drive usually go before the amp, delay and reverb after it."
+        },
+        "select": {
+          "title": "Compressor",
+          "text": "Select the block in slot A1."
+        },
+        "bypass": {
+          "title": "Turn it off",
+          "text": "Press the power button under block A1. A bypassed block turns grey and leaves the sound unchanged."
+        },
+        "enable": {
+          "title": "Turn it back on",
+          "text": "Press the power button again."
+        },
+        "move": {
+          "title": "Move the drive",
+          "text": "Drag the DRV block from A2 to A3. On a phone or with a keyboard: select it and press “right”."
+        },
+        "save": {
+          "title": "Save",
+          "text": "Press Save."
+        }
+      },
+      "quiz": {
+        "order": {
+          "question": "Where does a reverb usually sit?",
+          "options": {
+            "a": "Before the compressor",
+            "b": "Between the drive and the amp",
+            "c": "Near the end of the chain"
+          }
+        },
+        "bypass": {
+          "question": "What does a bypassed block do?",
+          "options": {
+            "a": "Passes the signal unchanged",
+            "b": "Mutes the sound",
+            "c": "Gets removed from the patch"
+          }
+        }
+      }
+    },
+    "blocks": {
+      "title": "Add and replace a block",
+      "summary": "Empty slots, choosing a model, removing.",
+      "steps": {
+        "empty": {
+          "title": "Empty slot",
+          "text": "Select the empty slot B1."
+        },
+        "chorus": {
+          "title": "Add modulation",
+          "text": "Press MOD: the first model of that type appears in the slot right away."
+        },
+        "second": {
+          "title": "One more slot",
+          "text": "Select slot B2."
+        },
+        "delay": {
+          "title": "Add a delay",
+          "text": "Press DLY."
+        },
+        "drive": {
+          "title": "Swap a model",
+          "text": "Select the drive in slot A1."
+        },
+        "replace": {
+          "title": "Another pedal",
+          "text": "Choose Zen Garden in the model list."
+        },
+        "back": {
+          "title": "Remove the chorus",
+          "text": "Select slot B1."
+        },
+        "remove": {
+          "title": "Delete the block",
+          "text": "Press NONE."
+        },
+        "save": {
+          "title": "Save",
+          "text": "Press Save."
+        }
+      },
+      "quiz": {
+        "none": {
+          "question": "How do you remove a block from a slot?",
+          "options": {
+            "a": "Double-click the block",
+            "b": "Choose the NONE type",
+            "c": "Press its power button"
+          }
+        },
+        "limit": {
+          "question": "What happens if the processor has no power left for a new block?",
+          "options": {
+            "a": "The patch is deleted",
+            "b": "The sound gets quieter",
+            "c": "A warning appears and the block is not added"
+          }
+        }
+      }
+    },
+    "amp": {
+      "title": "Amp and knobs",
+      "summary": "Knobs, reset, cabinet and equalizer.",
+      "steps": {
+        "amp": {
+          "title": "Amp",
+          "text": "Select the amp in slot A2."
+        },
+        "volume": {
+          "title": "Turn a knob",
+          "text": "Raise Volume to 55 or more: drag the knob up, use the mouse wheel or the ← → keys."
+        },
+        "reset": {
+          "title": "Reset a value",
+          "text": "Double-click the Volume knob to restore its default."
+        },
+        "cab": {
+          "title": "Cabinet",
+          "text": "Select the cabinet in slot A3. It simulates a speaker and a microphone."
+        },
+        "mic": {
+          "title": "Microphone",
+          "text": "Choose Dyn 421 in the Mic Type list."
+        },
+        "eq": {
+          "title": "Equalizer",
+          "text": "Select the EQ in slot A4."
+        },
+        "lows": {
+          "title": "Clear the mud",
+          "text": "If the sound is muddy, cut the lows: pull the 125Hz slider down to −5 or lower."
+        },
+        "save": {
+          "title": "Save",
+          "text": "Press Save."
+        }
+      },
+      "quiz": {
+        "reset": {
+          "question": "How do you restore a knob to its default?",
+          "options": {
+            "a": "Double-click it",
+            "b": "Right-click it",
+            "c": "Save the patch"
+          }
+        },
+        "muddy": {
+          "question": "The tone is muddy and boomy. What do you try first?",
+          "options": {
+            "a": "Add reverb",
+            "b": "Cut the low frequencies",
+            "c": "Raise the patch volume"
+          }
+        }
+      }
+    },
+    "device": {
+      "title": "Processor screen",
+      "summary": "The patch screen and the chain screen on the Ampero II Stage itself.",
+      "steps": {
+        "number": {
+          "title": "Patch number",
+          "text": "The patch screen shows bank and number in large type with the name below. The side arrows step through patches."
+        },
+        "info": {
+          "title": "Tempo and volume",
+          "text": "The patch tempo and volume are at the top."
+        },
+        "quick": {
+          "title": "Quick knobs",
+          "text": "The three fields at the bottom match the three knobs under the screen. With nothing assigned they read “Off”."
+        },
+        "toChain": {
+          "title": "Open the chain",
+          "text": "Press the mode icon in the top left corner of the screen."
+        },
+        "chain": {
+          "title": "Chain on screen",
+          "text": "The same two lines as in the editor: input, A slots, then B slots and output. Grey blocks are off."
+        },
+        "select": {
+          "title": "Select a block",
+          "text": "Press the active drive in slot A3. On the processor you touch the screen."
+        },
+        "load": {
+          "title": "Processor load",
+          "text": "The number in the corner shows how much power is used. At 99% you cannot add another block."
+        },
+        "toPatch": {
+          "title": "Back to the patch",
+          "text": "Press the mode icon again."
+        }
+      },
+      "quiz": {
+        "grey": {
+          "question": "What does a grey block mean on the chain screen?",
+          "options": {
+            "a": "The block is broken",
+            "b": "The block is off",
+            "c": "The block takes all the power"
+          }
+        },
+        "load": {
+          "question": "What does 99% on the chain screen mean?",
+          "options": {
+            "a": "There is almost no power left for a new block",
+            "b": "The patch is 99% saved",
+            "c": "Volume is nearly at maximum"
+          }
+        }
+      }
+    }
+  },
+  "presets": {
+    "title": "Preset builder",
+    "new": "New preset",
+    "newName": "New preset",
+    "import": "Import",
+    "imported": "Preset added.",
+    "badFile": "This is not an AmperoLab preset, or the file is damaged.",
+    "badLink": "The link is damaged, the preset did not open.",
+    "loading": "Opening the library…",
+    "search": "Search",
+    "notFound": "Nothing found.",
+    "untitled": "Untitled",
+    "local": "Presets are stored in this browser only. Save the important ones to a file.",
+    "empty": "Create a new preset or import a file.",
+    "name": "Name",
+    "author": "Author",
+    "tags": "Tags, comma separated",
+    "tagsHint": "worship, solo",
+    "level": "Patch volume: {value}",
+    "notes": "Notes",
+    "undo": "Undo",
+    "redo": "Redo",
+    "duplicate": "Duplicate",
+    "copyName": "{name} (copy)",
+    "export": "Download JSON",
+    "link": "Link",
+    "linkCopied": "Link copied.",
+    "linkFailed": "The browser did not allow copying the link.",
+    "print": "Print / PDF",
+    "delete": "Delete",
+    "confirmDelete": "Really delete?",
+    "note": "Changes are saved automatically. The block catalog is simplified.",
+    "card": {
+      "slot": "Slot",
+      "block": "Block",
+      "state": "State",
+      "params": "Parameters",
+      "on": "on",
+      "off": "off",
+      "emptyChain": "The chain is empty."
+    },
+    "prst": {
+      "button": "Download .prst",
+      "note": "The .prst file is experimental: check the settings in Ampero II Editor before playing. Tested with editor V1.5.1 and firmware V1.7.0. On the first download, pick an empty patch exported from the editor: it stays in your browser and serves as the base.",
+      "bad": "This is not an Ampero II patch. A .prst file exported from the editor is needed.",
+      "used": "This patch already has blocks. Pick an empty one.",
+      "done": "Downloaded {file} (export with the silence fix). Import exactly this file.",
+      "about": "What is a .prst file"
+    },
+    "files": "Download preset",
+    "about": "Preset details"
+  },
+  "player": {
+    "play": "Play",
+    "stop": "Stop",
+    "signal": "Signal",
+    "phrases": {
+      "chord": "Chords",
+      "riff": "Riff",
+      "notes": "Single notes"
+    },
+    "volume": "Volume",
+    "meter": "Output level, dB",
+    "note": "The sound is approximate: these are not Ampero models. Start quiet, especially on headphones.",
+    "failed": "The browser could not start audio.",
+    "chords": "Chords",
+    "upstroke": "upstroke",
+    "input": {
+      "title": "Real guitar",
+      "connect": "Connect guitar",
+      "disconnect": "Disconnect",
+      "device": "Input",
+      "fallbackName": "Input {n}",
+      "warning": "Wear headphones: with speakers the microphone will howl. Start quietly. Bluetooth has too much delay to play through.",
+      "active": "Your guitar goes through the preset chain.",
+      "denied": "No access to the input. Allow the microphone for this site and try again."
+    }
+  },
+  "guitar": {
+    "title": "Virtual guitar",
+    "subtitle": "Pick a guitar and pickups, flip the selector and hear the difference. The guitar plays through any of your presets.",
+    "model": "Guitar model",
+    "slots": {
+      "neck": "Neck",
+      "middle": "Middle",
+      "bridge": "Bridge"
+    },
+    "kinds": {
+      "humbucker": "Humbuckers",
+      "single": "Single coils",
+      "p90": "P-90"
+    },
+    "active": "active",
+    "switch": "Pickup selector",
+    "split": "single coil",
+    "through": "Play through a preset",
+    "clean": "No effects",
+    "untitled": "Untitled",
+    "closer": "Zoom into the body",
+    "whole": "Whole guitar"
+  },
+  "assistant": {
+    "title": "Guitar assistant",
+    "subtitle": "Ask about music, guitars, gear and the Ampero II Stage. A suggested chain opens in the builder with one button.",
+    "history": "Conversation",
+    "user": "You",
+    "assistant": "Assistant",
+    "question": "Your question",
+    "send": "Send",
+    "stop": "Stop",
+    "new": "New chat",
+    "apply": "Apply to the builder",
+    "privacy": "An external AI service answers and can be wrong. Do not type personal data. Enter sends, Shift+Enter adds a line.",
+    "examples": {
+      "clean": "How do I build a clean tone for arpeggios?",
+      "noise": "My overdrive hums and hisses, what can I do?",
+      "pickups": "What is the difference between bridge and neck?",
+      "delay": "Set up delay and reverb for ambient"
+    },
+    "errors": {
+      "rate": "Too many questions in a row. Wait a little and ask again.",
+      "budget": "The shared daily question limit is used up. Come back tomorrow.",
+      "not_configured": "The assistant is not connected yet: the server has no AI service key.",
+      "unavailable": "The AI service did not answer. Try again in a minute.",
+      "bad_request": "The conversation could not be sent. Start a new chat."
+    }
+  }
+}
